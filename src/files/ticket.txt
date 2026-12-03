@@ -1,0 +1,20 @@
+
+===== TICKET =====
+
+Fecha: 2026-05-11
+
+Hora: 12:45:50.732641800
+
+Cliente: Luis Atencia
+
+Productos:
+ - Mesa: 273,78 euros
+ - Lampara: 283,16 euros
+ - Mesa: 215,51 euros
+ - Lampara: 252,72 euros
+
+Total: 1025,17 euros
+
+Encargado: Jorge López
+
+MUCHAS GRACIAS POR CONFIAR EN IKEA
